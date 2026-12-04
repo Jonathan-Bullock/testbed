@@ -1,0 +1,1 @@
+﻿Get-NetIPAddress | select IPAddress, prefixlength | Where-Object prefixlength -lt 20 -and IPAddress 
